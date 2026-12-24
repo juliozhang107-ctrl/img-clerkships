@@ -506,3 +506,14 @@ body::before { content: none; display: none; }
 @media (forced-colors: active) {
   .hero { background: Canvas; }
 }
+
+/* Short notice under the introduction */
+.notice { font-size: 16px; line-height: 1.5; color: var(--muted); border-left: 2px solid var(--sand); padding-left: 14px; margin: 20px 0 0; max-width: 60ch; }
+.notice strong { font-weight: 600; color: var(--ink); }
+
+/* Top right: link to the guide beside the button */
+.top-nav { position: absolute; top: 24px; right: 32px; z-index: 5; display: flex; align-items: center; gap: 22px; }
+.top-nav .top-action { position: static; }
+.top-nav > a:first-child { font-size: 15px; padding: 8px 0; text-decoration: none; }
+.top-nav > a:first-child:hover { text-decoration: underline; text-underline-offset: 0.4em; }
+@media (max-width: 600px) { .top-nav { top: 16px; right: 20px; } }
